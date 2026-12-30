@@ -1,0 +1,37 @@
+[
+  {
+    "id": "TC_001",
+    "title": "Verify whether the login is successful",
+    "preconditions": "Chrome Browser",
+    "steps": "Open the URL -- click on the login page -- insert valid login data -- click on the login button",
+    "expected": "Login success"
+  },
+  {
+    "id": "TC_002",
+    "title": "Verify login with invalid username",
+    "preconditions": "Chrome Browser and login page is open",
+    "steps": "Open the URL -- click on the login page -- enter an invalid username and valid password -- click on the login button",
+    "expected": "Appropriate error message should be displayed"
+  },
+  {
+    "id": "TC_003",
+    "title": "Verify login with invalid password",
+    "preconditions": "Chrome Browser and login page is open",
+    "steps": "Open the URL -- click on the login page -- enter a valid username and invalid password -- click on the login button",
+    "expected": "Login should fail with an error message"
+  },
+  {
+    "id": "TC_004",
+    "title": "Verify login with empty fields",
+    "preconditions": "Chrome Browser and login page is open",
+    "steps": "Open the URL -- click on the login page -- leave the username and password fields empty -- click on the login button",
+    "expected": "Required field validation messages should be displayed"
+  },
+  {
+    "id": "TC_005",
+    "title": "Verify password masking",
+    "preconditions": "Chrome Browser and login page is open",
+    "steps": "Open the URL -- click on the login page -- enter a password in the password field",
+    "expected": "Password characters should be hidden"
+  }
+]

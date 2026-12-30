@@ -1,0 +1,7 @@
+{
+  "id": "TC_001",
+  "title": "Verify whether the login is successfull",
+  "preconditions": "Chrome Browser",
+  "steps": "Open the url--click on the login page -- insert the data -- check the data",
+  "expected": "login success"
+}
